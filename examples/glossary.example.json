@@ -1,0 +1,11 @@
+{
+  "terms": [
+    {
+      "term": "Retrieval-Augmented Generation",
+      "aliases": ["RAG", "檢索增強生成"],
+      "category": "AI",
+      "definition": "結合資料檢索與生成式模型的技術。",
+      "notes": "字幕中若被辨識成相近音，應校正為 RAG 或檢索增強生成。"
+    }
+  ]
+}
